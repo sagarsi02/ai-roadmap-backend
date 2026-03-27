@@ -1,0 +1,94 @@
+# 🔐 Environment variables
+
+.env
+.env.*
+*.env
+
+# 🐍 Python cache / compiled files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# 🧪 Virtual environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# 📦 Distribution / packaging
+
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 📊 Logs and databases
+
+*.log
+*.sqlite3
+*.db
+
+# 🧰 FastAPI / Uvicorn
+
+*.pid
+*.sock
+
+# 🔧 IDE / Editor files
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# 🧪 Testing / coverage
+
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+htmlcov/
+
+# 📁 Migrations (optional - if using Alembic)
+
+# Uncomment if you don’t want migrations tracked
+
+# migrations/
+
+# 📦 Node (if frontend inside project)
+
+node_modules/
+
+# 🔐 Secrets / keys
+
+*.pem
+*.key
+
+# 📂 Temporary files
+
+tmp/
+temp/
+*.tmp
+
+# 🐳 Docker (optional)
+
+docker-compose.override.yml
+*.tar
+
+# 🔥 Misc
+
+*.bak
+*.backup

@@ -1,0 +1,18 @@
+[project]
+name = "ai-roadmap-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "celery>=5.6.3",
+    "faiss-cpu>=1.13.2",
+    "fastapi>=0.135.2",
+    "langchain>=1.2.13",
+    "langchain-text-splitters>=1.1.1",
+    "openai>=2.30.0",
+    "pypdf>=6.1.1",
+    "python-multipart>=0.0.20",
+    "redis>=6.4.0",
+    "uvicorn>=0.42.0",
+]
